@@ -1,4 +1,4 @@
-# BlueBus - An IBus-enabled, fully integrated Bluetooth module for your car.
+# BlueBus - An IBus-enabled, fully integrated Bluetooth module for your vehicle.
 ### Play music, take calls and experience OEM-like integration. Full OE Telephone emulation out of the box. Use the OE Mic, or use any standard 3.5mm microphone.
 
 ***

@@ -11,3 +11,16 @@
 	* Connects to the 3 Pin cable that generally runs to the CD changer, or in some vehicles, to the Sirius XM module. 
 	* _Note: Owners of Sirius XM- equipped vehicles should verify the [Sirius XM slave cable wiring](https://github.com/tedsalmon/BlueBus/wiki/Usage-with-SiriusXM-Module). It is oftentimes wrong from the factory._
 
+
+***
+
+![Right Side Ports, Labeled](https://i.imgur.com/6NNkql0.png)
+
+* **Micro USB**
+	* Enables flashing the firmware of BlueBus with later revisions. Instructions and resources for [how to flash the firmware of BlueBus](https://github.com/tedsalmon/BlueBus/wiki/Firmware-Upgrade) are available.
+* **Status LED Window**
+	* Green - BlueBus is on and operating normally. BlueBus powers off around 3 minutes after the vehicle is shut down.
+	* Red -
+	* Blue - 
+* **3.5mm Mic Input**
+	* Any third party microphone of your choice may be used for telephone calls.

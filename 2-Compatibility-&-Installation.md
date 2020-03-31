@@ -1,5 +1,5 @@
 ### Known Compatibility
-BlueBus is compatible with the following IBus-Enabled vehicles
+BlueBus is compatible with the following IBus-enabled vehicles
 
 * BMW 3-series E46 (1998-2006)
 * BMW 5-series E39 (1995-2004)

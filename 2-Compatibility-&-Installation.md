@@ -10,7 +10,7 @@ BlueBus is compatible with the following IBus-enabled vehicles
 * BMW New Mini One and Cooper R50 (2001-2006) R52 (2005-2008) and the R53 (2001-2006)
 * BMW Range Rover L30/L322 (1999-2003)
 * BMW Rover 75 R40 (1999-2005)
-* _Japanese Cars are **not** supported!_
+* _Japanese vehicles are **not** supported!_ 
 
 ### Installation
 

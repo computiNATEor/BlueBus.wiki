@@ -1,6 +1,4 @@
-Thank you for your interest in BlueBus!
-
-# Design
+BlueBus is approximately the size of a deck of cards. It is just over 10cm in length.
 
 ![Top of Module](https://i.imgur.com/aZb0jQm.png)
 

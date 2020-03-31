@@ -10,8 +10,6 @@
     * [Fully open source, down to the hardware](https://github.com/tedsalmon/BlueBus)
     * Extremely high quality audio output
 
-***
-
 * **Design**
 
 BlueBus is just larger than of a deck of cards, at approximately 10cm in length.

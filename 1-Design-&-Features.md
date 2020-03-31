@@ -20,3 +20,5 @@ BlueBus is just larger than of a deck of cards, at approximately 10cm in length.
 ![Top Right 3/4 View](https://i.imgur.com/i0tXWeM.png)
 
 ![Top Left 3/4 View](https://i.imgur.com/IFufmZ8.png)
+
+BlueBus's case has been designed to utilize the 96mm-spaced mounting studs in some BMW navigation brackets.

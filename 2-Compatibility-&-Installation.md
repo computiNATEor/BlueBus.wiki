@@ -14,5 +14,7 @@ BlueBus is compatible with the following IBus-Enabled vehicles
 
 ### Installation
 
-BlueBus installation can be as simple as removing the factory CD changer and plugging in BlueBus. To fully optimize BlueBus, with wiring instructions, a full UI walkthrough, and detailed mounting information, please refer to [Ryan Schultz/E39Source's excellent and thorough video](https://www.youtube.com/watch?v=8oEa9oZkOIo). A Table of Contents is at the beginning of the video.
+BlueBus installation can be as simple as removing the factory CD changer and plugging in BlueBus. 
+
+To fully optimize BlueBus, with wiring instructions, a full UI walkthrough, and detailed mounting information, please refer to [Ryan Schultz/E39Source's excellent and thorough video](https://www.youtube.com/watch?v=8oEa9oZkOIo). A Table of Contents is at the beginning of the video.
  

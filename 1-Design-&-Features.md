@@ -15,7 +15,7 @@
 
 * BlueBus is just larger than a deck of cards, at approximately 10cm in length. 
 * BlueBus's case has been designed to utilize the 96mm-spaced mounting studs in some BMW navigation/radio brackets. 
-* For more detailed information on the ports on BlueBus, please see the next section of the Owner's Manual.
+* For more detailed information on the ports on BlueBus, please see the 3rd section of the Owner's Manual, "Ports & Connections
 
 ![Top of Module](https://i.imgur.com/aZb0jQm.png)
 
@@ -23,3 +23,6 @@
 
 ![Top Left 3/4 View](https://i.imgur.com/IFufmZ8.png)
 
+![Left Side Ports, Labeled](https://i.imgur.com/OVeUWbW.png)
+
+![Right Side Ports, Labeled](https://i.imgur.com/6NNkql0.png)

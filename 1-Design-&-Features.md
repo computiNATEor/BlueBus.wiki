@@ -3,7 +3,7 @@
 * Audio
     * Full integration with the vehicle for an OE-like experience
     * Full Support for the Business CD (CD53) and Navigation Systems (both C43 and BM53)
-    * Bluetooth streaming from any modern device
+    * Bluetooth streaming from any modern device*
     * Metadata display on all UIs
     * Compatible with the analog and digital (coaxial) DSP system
     * Extremely high quality audio output
@@ -38,3 +38,5 @@
 ![Left Side Ports, Labeled](https://i.imgur.com/OVeUWbW.png)
 
 ![Right Side Ports, Labeled](https://i.imgur.com/6NNkql0.png)
+
+*See "Known Issues" section to confirm device compatibility

@@ -4,4 +4,4 @@ To use BlueBus, press **MODE** on your radio/navigation display to cycle through
 
 ### Pairing Devices
 
-BlueBus's Bluetooth connection will be automatically "discoverable." To pair your device with BlueBus, simply select BlueBus in your device's Bluetooth menu. There is no default PIN set, but it can be configured to require one if you desire. Please see the section on 
+BlueBus's Bluetooth connection will be automatically "discoverable." To pair your device with BlueBus, simply select BlueBus in your device's Bluetooth menu. There is no default PIN set, but it can be configured to require one if you desire. Please see section 4c Updating Firmware for more information.
